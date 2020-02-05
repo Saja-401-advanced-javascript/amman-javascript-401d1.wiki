@@ -4,6 +4,7 @@ Access Controls are the selective restriction of resources. Access Controls are 
 
 33 Application Flow and Access Control
 Applications of all types have varying degrees of access based on user type and UI requirements.
+
  ** A CMS might:** 
 
    - Allow admin users to create categories, content, manage user accounts, and run reports
